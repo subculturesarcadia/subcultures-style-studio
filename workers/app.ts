@@ -47,9 +47,14 @@ function normalizeEmail(email: string): string {
   return email.trim().toLowerCase();
 }
 
-function isProdUrl(env: EnvBindings): boolean {
-  const url = env.PUBLIC_SITE_URL || '';
-  return url.startsWith('https://');
+function isProdUrl(env: EnvBindings, reqUrl?: string): boolean {
+  const configured = env.PUBLIC_SITE_URL || '';
+  return configured.startsWith('https://') || (reqUrl ? reqUrl.startsWith('https://') : false);
+}
+
+function resolveSiteUrl(env: EnvBindings, req: Request): string {
+  if (env.PUBLIC_SITE_URL) return env.PUBLIC_SITE_URL.replace(/\/+$/, '');
+  return new URL(req.url).origin;
 }
 
 async function getAuthenticatedCustomerId(
@@ -154,6 +159,7 @@ async function processStripeEvent(
       object: Record<string, unknown>;
     };
   },
+  fallbackOrigin = 'http://localhost:5173',
 ): Promise<{ duplicate: boolean; handled: boolean }> {
   const existingEvent = await db
     .prepare(`SELECT event_id FROM stripe_events WHERE event_id = ?`)
@@ -268,7 +274,9 @@ async function processStripeEvent(
       )
       .run();
 
-    const siteUrl = env.PUBLIC_SITE_URL || 'http://localhost:5173';
+    const siteUrl = env.PUBLIC_SITE_URL
+      ? env.PUBLIC_SITE_URL.replace(/\/+$/, '')
+      : fallbackOrigin;
     const bundleName = AESTHETIC_BUNDLES[order.aesthetic]?.name ?? order.aesthetic;
     await sendTransactionalEmail(db, env, {
       to: order.email,
@@ -324,12 +332,14 @@ export function createApiApp(getBindings: (c: { env: unknown }) => EnvBindings) 
 
   app.use('/api/*', async (c, next) => {
     const env = getBindings(c);
-    const allowedOrigin = env.PUBLIC_SITE_URL || 'http://localhost:5173';
+    const reqOrigin = new URL(c.req.raw.url).origin;
+    const allowedOrigin = env.PUBLIC_SITE_URL ? env.PUBLIC_SITE_URL.replace(/\/+$/, '') : reqOrigin;
     return cors({
       origin: (origin) => {
         if (!origin) return allowedOrigin;
         if (
           origin === allowedOrigin ||
+          origin === reqOrigin ||
           origin.startsWith('http://localhost:') ||
           origin.startsWith('http://127.0.0.1:')
         ) {
@@ -419,7 +429,7 @@ export function createApiApp(getBindings: (c: { env: unknown }) => EnvBindings) 
     const orderId = randomId('ord');
     const publicReference = generatePublicOrderReference();
     const now = new Date().toISOString();
-    const siteUrl = env.PUBLIC_SITE_URL || 'http://localhost:5173';
+    const siteUrl = resolveSiteUrl(env, c.req.raw);
     const shippingAddr =
       shippingLine1 && shippingCity
         ? {
@@ -644,7 +654,12 @@ export function createApiApp(getBindings: (c: { env: unknown }) => EnvBindings) 
       data: { object: Record<string, unknown> };
     };
 
-    const result = await processStripeEvent(env.DB, env, event);
+    const result = await processStripeEvent(
+      env.DB,
+      env,
+      event,
+      new URL(c.req.raw.url).origin,
+    );
     return c.json({ received: true, ...result });
   });
 
@@ -689,7 +704,7 @@ export function createApiApp(getBindings: (c: { env: unknown }) => EnvBindings) 
       setCookie(c, CUSTOMER_COOKIE, signedCookie, {
         httpOnly: true,
         sameSite: 'Lax',
-        secure: isProdUrl(env),
+        secure: isProdUrl(env, c.req.raw.url),
         path: '/',
         maxAge: 14 * 24 * 60 * 60,
       });
@@ -778,7 +793,7 @@ export function createApiApp(getBindings: (c: { env: unknown }) => EnvBindings) 
       )
       .run();
 
-    const siteUrl = env.PUBLIC_SITE_URL || 'http://localhost:5173';
+    const siteUrl = resolveSiteUrl(env, c.req.raw);
     const verifyPath =
       purpose === 'order_lookup' && orderRef
         ? `/order-questionnaire?ref=${encodeURIComponent(orderRef)}&token=${encodeURIComponent(magicToken)}`
@@ -894,7 +909,7 @@ export function createApiApp(getBindings: (c: { env: unknown }) => EnvBindings) 
     setCookie(c, CUSTOMER_COOKIE, signedCookie, {
       httpOnly: true,
       sameSite: 'Lax',
-      secure: isProdUrl(env),
+      secure: isProdUrl(env, c.req.raw.url),
       path: '/',
       maxAge: 14 * 24 * 60 * 60,
     });
@@ -1523,7 +1538,7 @@ export function createApiApp(getBindings: (c: { env: unknown }) => EnvBindings) 
     setCookie(c, ADMIN_COOKIE, signedCookie, {
       httpOnly: true,
       sameSite: 'Lax',
-      secure: isProdUrl(env),
+      secure: isProdUrl(env, c.req.raw.url),
       path: '/',
       maxAge: 12 * 60 * 60,
     });

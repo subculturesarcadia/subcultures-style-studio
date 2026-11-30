@@ -97,7 +97,7 @@ function localApiPlugin(): Plugin {
 }
 
 export default defineConfig({
-  base: '/subcultures-style-studio/',
+  base: '/',
   plugins: [react(), localApiPlugin()],
   server: {
     port: 5173,

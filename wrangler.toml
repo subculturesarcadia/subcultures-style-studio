@@ -11,5 +11,8 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "subcultures-style-studio-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "529e82be-b2ba-411f-920f-ede11e9709bb"
 migrations_dir = "migrations"
+
+[vars]
+PUBLIC_SITE_URL = "https://subcultures-style-studio.subcultures-style-studio.workers.dev"
