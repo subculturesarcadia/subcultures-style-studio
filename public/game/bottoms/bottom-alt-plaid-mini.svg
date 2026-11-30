@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <defs>
+    <pattern id="plaidPattern" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#2A1722"/>
+      <rect x="0" y="6" width="16" height="4" fill="#8C1A36" opacity="0.8"/>
+      <rect x="6" y="0" width="4" height="16" fill="#8C1A36" opacity="0.8"/>
+      <line x1="0" y1="13" x2="16" y2="13" stroke="#D5CEDB" stroke-width="1"/>
+      <line x1="13" y1="0" x2="13" y2="16" stroke="#D5CEDB" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <path d="M164 374 Q200 385 236 374 L256 462 L238 458 L234 464 L214 458 L200 464 L186 458 L166 464 L162 458 L144 462 Z" fill="url(#plaidPattern)" stroke="#0F090E" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Safety pins & hip chain -->
+  <path d="M158 394 Q188 418 228 408" stroke="#D7D2DE" stroke-width="2.2" stroke-dasharray="3 2"/>
+  <rect x="166" y="422" width="10" height="4" rx="2" stroke="#E8E4F0" stroke-width="1.5"/>
+  <rect x="168" y="434" width="10" height="4" rx="2" stroke="#E8E4F0" stroke-width="1.5"/>
+
+</svg>

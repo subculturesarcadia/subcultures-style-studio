@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <!-- Striped long-sleeve emo top -->
+  <path d="M163 252 L140 266 L118 330 L146 378 L156 372 L134 330 L152 284 L167 282 L170 356 Q200 364 230 356 L233 282 L248 284 L268 338 L266 400 L278 400 L282 334 L258 266 L237 252 Q200 265 163 252 Z" fill="#1B1821" stroke="#0A080C" stroke-width="2.2" stroke-linejoin="round"/>
+  <g stroke="#9E1B3B" stroke-width="5" opacity="0.9">
+    <line x1="168" y1="285" x2="232" y2="285"/>
+    <line x1="169" y1="303" x2="231" y2="303"/>
+    <line x1="170" y1="321" x2="230" y2="321"/>
+    <line x1="170" y1="339" x2="230" y2="339"/>
+  </g>
+
+</svg>

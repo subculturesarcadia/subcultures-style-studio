@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <!-- Baby tee with cap sleeves -->
+  <path d="M164 250 L144 264 L152 290 L166 284 L169 348 Q200 355 231 348 L234 284 L248 290 L256 264 L236 250 Q200 264 164 250 Z" fill="#FFB8DC" stroke="#9C2A65" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M178 260 Q200 272 222 260" stroke="#9C2A65" stroke-width="2"/>
+  <!-- Angel wing graphic -->
+  <path d="M200 296 C188 286, 176 294, 182 310 C190 306, 196 306, 200 314 C204 306, 210 306, 218 310 C224 294, 212 286, 200 296 Z" fill="#FFFFFF" stroke="#C83E88" stroke-width="1.5"/>
+  <circle cx="200" cy="302" r="5" fill="#FF3D9A"/>
+
+</svg>

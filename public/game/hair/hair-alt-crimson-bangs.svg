@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <!-- Split dye obsidian + deep crimson -->
+  <path d="M142 125 C120 160, 122 235, 134 286 L154 256 L154 135 Z" fill="#17141A" stroke="#050406" stroke-width="2.5"/>
+  <path d="M258 125 C280 160, 278 235, 266 286 L246 256 L246 135 Z" fill="#8C1835" stroke="#2D0712" stroke-width="2.5"/>
+  <path d="M144 126 C142 78, 175 64, 200 66 L200 102 C178 96, 156 108, 144 126 Z" fill="#17141A" stroke="#050406" stroke-width="2.5"/>
+  <path d="M256 126 C258 78, 225 64, 200 66 L200 102 C222 96, 244 108, 256 126 Z" fill="#8C1835" stroke="#2D0712" stroke-width="2.5"/>
+  <path d="M150 116 L168 128 L184 106 L200 124 L200 84 C174 84, 156 96, 150 116 Z" fill="#1E1A22" stroke="#050406" stroke-width="1.8"/>
+  <path d="M250 116 L232 128 L216 106 L200 124 L200 84 C226 84, 244 96, 250 116 Z" fill="#A61F41" stroke="#2D0712" stroke-width="1.8"/>
+
+</svg>

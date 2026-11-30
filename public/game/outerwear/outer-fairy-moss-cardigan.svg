@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <!-- Open distressed olive knit cardigan -->
+  <path d="M158 250 L138 264 L118 334 L144 382 L156 376 L136 332 L154 282 L166 282 L162 416 L186 416 L186 260 Z" fill="#637049" stroke="#28301B" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M242 250 L262 264 L282 334 L274 394 L262 392 L266 336 L246 282 L234 282 L238 416 L214 416 L214 260 Z" fill="#637049" stroke="#28301B" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Distressed knit lines -->
+  <path d="M168 380 L180 380 M170 392 L182 392 M220 375 L232 375 M218 390 L230 390" stroke="#3B4429" stroke-width="1.8"/>
+
+</svg>

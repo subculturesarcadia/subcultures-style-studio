@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <line x1="168" y1="248" x2="168" y2="274" stroke="#FF5EB8" stroke-width="3"/>
+  <line x1="232" y1="248" x2="232" y2="274" stroke="#FF5EB8" stroke-width="3"/>
+  <path d="M162 272 Q180 284 200 278 Q220 284 238 272 L233 356 L258 468 Q200 482 142 468 L167 356 Z" fill="#A6C8FF" stroke="#365A96" stroke-width="2.2"/>
+  <path d="M162 272 Q180 294 200 280 Q220 294 238 272" stroke="#FF5EB8" stroke-width="3"/>
+  <path d="M142 468 Q200 482 258 468" stroke="#FF5EB8" stroke-width="4" stroke-dasharray="4 3"/>
+
+</svg>

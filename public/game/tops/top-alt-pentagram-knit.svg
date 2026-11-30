@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <path d="M164 252 L158 286 L169 354 Q200 362 231 354 L242 286 L236 252 Q200 266 164 252 Z" fill="#1A181F" stroke="#070609" stroke-width="2.4"/>
+  <!-- Red graphic star -->
+  <polygon points="200,284 206,302 225,302 210,313 215,331 200,320 185,331 190,313 175,302 194,302" fill="none" stroke="#C82348" stroke-width="2.4"/>
+  <circle cx="200" cy="310" r="19" stroke="#C82348" stroke-width="1.6"/>
+
+</svg>

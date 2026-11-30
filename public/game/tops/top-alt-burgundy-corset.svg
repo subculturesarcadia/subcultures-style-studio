@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <defs>
+    <linearGradient id="oxblood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B142C"/>
+      <stop offset="100%" stop-color="#260812"/>
+    </linearGradient>
+  </defs>
+  <line x1="168" y1="248" x2="168" y2="274" stroke="#181217" stroke-width="3.5"/>
+  <line x1="232" y1="248" x2="232" y2="274" stroke="#181217" stroke-width="3.5"/>
+  <path d="M162 272 Q180 284 200 278 Q220 284 238 272 L231 356 L200 366 L169 356 Z" fill="url(#oxblood)" stroke="#11090E" stroke-width="2.4"/>
+  <!-- Black lace cups & corset boning -->
+  <path d="M162 272 Q180 295 200 282 Q220 295 238 272 Q220 264 200 278 Q180 264 162 272 Z" fill="#171319" stroke="#080609" stroke-width="1.5"/>
+  <line x1="184" y1="292" x2="184" y2="356" stroke="#120B10" stroke-width="1.8"/>
+  <line x1="216" y1="292" x2="216" y2="356" stroke="#120B10" stroke-width="1.8"/>
+  <path d="M193 292 L207 304 M207 292 L193 304 M193 310 L207 322 M207 310 L193 322 M193 328 L207 340 M207 328 L193 340" stroke="#C8BED0" stroke-width="1.3"/>
+
+</svg>

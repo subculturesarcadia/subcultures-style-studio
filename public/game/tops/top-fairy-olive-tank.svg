@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <path d="M166 252 L160 282 L169 350 Q200 358 231 350 L240 282 L234 252 L222 252 Q200 274 178 252 Z" fill="#636F4C" stroke="#2D3421" stroke-width="2.2"/>
+  <!-- Dark beaded neckline studs -->
+  <g fill="#2A2722">
+    <circle cx="182" cy="272" r="2.2"/><circle cx="191" cy="278" r="2.4"/><circle cx="200" cy="280" r="2.6"/><circle cx="209" cy="278" r="2.4"/><circle cx="218" cy="272" r="2.2"/>
+    <circle cx="187" cy="286" r="1.8"/><circle cx="200" cy="290" r="2"/><circle cx="213" cy="286" r="1.8"/>
+  </g>
+
+</svg>

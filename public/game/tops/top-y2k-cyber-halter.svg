@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2F6FF"/>
+      <stop offset="45%" stop-color="#B9C6DF"/>
+      <stop offset="100%" stop-color="#7684A3"/>
+    </linearGradient>
+  </defs>
+  <path d="M188 238 L166 286 L172 346 Q200 358 228 346 L234 286 L212 238 Z" fill="url(#chrome)" stroke="#3B455E" stroke-width="2.2"/>
+  <circle cx="200" cy="272" r="7" fill="#FF6AC1" stroke="#3B455E" stroke-width="1.8"/>
+
+</svg>

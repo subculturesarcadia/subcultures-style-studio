@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <!-- Jagged spiky jet-black wolf cut -->
+  <path d="M136 125 L112 108 L134 98 L122 76 L150 78 L156 54 L178 68 L200 46 L222 68 L244 54 L250 78 L278 76 L266 98 L288 108 L264 125 L278 165 L260 198 L268 238 L242 214 L245 135 C235 102, 165 102, 155 135 L158 214 L132 238 L140 198 L122 165 Z" fill="#18161C" stroke="#080709" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Choppy micro-bangs -->
+  <path d="M152 118 L164 94 L176 116 L188 90 L200 118 L212 90 L224 116 L236 94 L248 118 C236 86, 164 86, 152 118 Z" fill="#23202A" stroke="#080709" stroke-width="2" stroke-linejoin="round"/>
+
+</svg>

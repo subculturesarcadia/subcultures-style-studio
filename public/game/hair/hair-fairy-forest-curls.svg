@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <defs>
+    <linearGradient id="darkBrunette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A2E20"/>
+      <stop offset="100%" stop-color="#28170F"/>
+    </linearGradient>
+  </defs>
+  <path d="M136 130 C110 175, 114 255, 110 340 C122 365, 146 355, 150 310 C152 245, 152 175, 154 130 Z" fill="url(#darkBrunette)" stroke="#1B0E08" stroke-width="2.5"/>
+  <path d="M264 130 C290 175, 286 255, 290 340 C278 365, 254 355, 250 310 C248 245, 248 175, 246 130 Z" fill="url(#darkBrunette)" stroke="#1B0E08" stroke-width="2.5"/>
+  <path d="M142 128 C142 75, 178 64, 200 68 C222 64, 258 75, 258 128 C246 100, 222 92, 200 96 C178 92, 154 100, 142 128 Z" fill="url(#darkBrunette)" stroke="#1B0E08" stroke-width="2.5"/>
+
+</svg>

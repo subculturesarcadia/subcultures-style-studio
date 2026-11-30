@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <defs>
+    <linearGradient id="denim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3C5882"/>
+      <stop offset="60%" stop-color="#273D5E"/>
+      <stop offset="100%" stop-color="#1E304B"/>
+    </linearGradient>
+  </defs>
+  <path d="M163 386 Q200 398 237 386 L248 430 L256 680 L204 680 L200 475 L196 680 L144 680 L152 430 Z" fill="url(#denim)" stroke="#142033" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Waistband + silver chain belt -->
+  <path d="M162 392 Q200 404 238 392" stroke="#9BAEC9" stroke-width="2" stroke-dasharray="4 2"/>
+  <path d="M160 395 Q185 415 215 404 Q232 398 240 393" stroke="#E5E9F0" stroke-width="2.5" stroke-dasharray="3 2"/>
+
+</svg>

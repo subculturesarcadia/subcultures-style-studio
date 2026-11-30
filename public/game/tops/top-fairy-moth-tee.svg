@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <path d="M163 250 L142 266 L150 294 L166 286 L168 354 Q200 362 232 354 L234 286 L250 294 L258 266 L237 250 Q200 264 163 250 Z" fill="#7D8669" stroke="#363B2A" stroke-width="2.2"/>
+  <!-- Moth motif -->
+  <ellipse cx="200" cy="308" rx="3.5" ry="12" fill="#2A261F"/>
+  <path d="M198 302 C180 288, 174 304, 188 312 C180 318, 186 326, 198 314 Z" fill="#D9CEB8" stroke="#2A261F" stroke-width="1.4"/>
+  <path d="M202 302 C220 288, 226 304, 212 312 C220 318, 214 326, 202 314 Z" fill="#D9CEB8" stroke="#2A261F" stroke-width="1.4"/>
+
+</svg>

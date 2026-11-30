@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <path d="M140 125 C124 180, 128 245, 134 300 C142 296, 148 270, 150 220 Z" fill="#D5C4A1" stroke="#6E5D40" stroke-width="2.2"/>
+  <path d="M260 125 C276 180, 272 245, 266 300 C258 296, 252 270, 250 220 Z" fill="#D5C4A1" stroke="#6E5D40" stroke-width="2.2"/>
+  <path d="M144 128 C142 78, 176 64, 200 66 C224 64, 258 78, 256 128 C242 98, 220 92, 200 96 C180 92, 158 98, 144 128 Z" fill="#E3D4B5" stroke="#6E5D40" stroke-width="2.4"/>
+  <!-- Tiny woven braid ties -->
+  <circle cx="137" cy="245" r="4" fill="#6D7D57"/>
+  <circle cx="263" cy="245" r="4" fill="#6D7D57"/>
+
+</svg>

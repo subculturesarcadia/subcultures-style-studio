@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <!-- Left platform heel -->
+  <path d="M156 672 L185 672 L188 708 L178 730 L150 730 L152 700 Z" fill="#FF3D9A" stroke="#6E0A3C" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="150" y="716" width="36" height="14" rx="4" fill="#D41772" stroke="#6E0A3C" stroke-width="2"/>
+  <!-- Right platform heel -->
+  <path d="M215 672 L244 672 L248 700 L250 730 L222 730 L212 708 Z" fill="#FF3D9A" stroke="#6E0A3C" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="214" y="716" width="36" height="14" rx="4" fill="#D41772" stroke="#6E0A3C" stroke-width="2"/>
+
+</svg>

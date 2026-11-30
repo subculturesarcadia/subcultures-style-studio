@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <defs>
+    <linearGradient id="hotPink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF5EB8"/>
+      <stop offset="100%" stop-color="#E1187C"/>
+    </linearGradient>
+  </defs>
+  <!-- Spaghetti straps -->
+  <line x1="166" y1="248" x2="168" y2="275" stroke="#FF5EB8" stroke-width="3.5"/>
+  <line x1="234" y1="248" x2="232" y2="275" stroke="#FF5EB8" stroke-width="3.5"/>
+  <!-- Sweetheart crop cami -->
+  <path d="M162 272 Q182 284 200 278 Q218 284 238 272 L233 348 Q200 356 167 348 Z" fill="url(#hotPink)" stroke="#7E0A44" stroke-width="2.2"/>
+  <!-- Rhinestone sparkles -->
+  <g fill="#FFF5FA" opacity="0.9">
+    <circle cx="182" cy="292" r="2.2"/><circle cx="195" cy="296" r="2"/><circle cx="206" cy="294" r="2.2"/><circle cx="220" cy="290" r="2"/>
+    <circle cx="188" cy="306" r="2"/><circle cx="200" cy="310" r="2.5"/><circle cx="212" cy="306" r="2"/>
+    <circle cx="192" cy="322" r="1.8"/><circle cx="208" cy="322" r="1.8"/>
+  </g>
+
+</svg>

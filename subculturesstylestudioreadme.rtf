@@ -1,0 +1,486 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2709
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \
+# SubculturesStyleStudio\
+\
+An interactive fashion discovery and styling experience built around alternative fashion, personal expression, and curated physical clothing bundles.\
+\
+SubculturesStyleStudio combines the nostalgia of early-2000s fashion games with modern fashion discovery. Visitors can explore different aesthetics, discover their personal style, play with a customizable virtual doll, and shop for individually curated clothing bundles.\
+\
+The website is designed to be an experience in itself\'97not simply an online store.\
+\
+---\
+\
+## Project Status\
+\
+**Current stage:** Planning and documentation  \
+**Implementation:** Not yet started  \
+**Repository:** `subcultures-style-studio`  \
+**Domain:** Undecided  \
+**License:** No open-source license\
+\
+The project is currently in its planning and specification stage. The Master Project Blueprint and Gemini Asset Library Brief define the product requirements and visual direction.\
+\
+Implementation should begin only after the coding agent has reviewed the project documentation.\
+\
+---\
+\
+# IMPORTANT: Instructions for AI Coding Agents\
+\
+Before performing ANY development work, making changes, creating files, choosing architecture, or implementing features, you MUST read the following documents in full:\
+\
+1. `README.md`\
+2. `SubculturesStyleStudio_Master_Project_Blueprint.md`\
+3. `SubculturesStyleStudio_Gemini_Asset_Library_Brief.md`\
+\
+These documents are the primary sources of truth for this project.\
+\
+### Required behavior\
+\
+- Read all three documents before beginning work.\
+- Treat the Master Project Blueprint as the primary source for product functionality, requirements, architecture, and development direction.\
+- Treat the Gemini Asset Library Brief as the primary source for visual assets, illustration standards, doll design, clothing assets, and aesthetic direction.\
+- Do not invent features or change established requirements without approval.\
+- Do not substitute generic design choices for the project's established visual identity.\
+- Inspect the existing repository and its files before making modifications.\
+- Do not overwrite, delete, or substantially restructure existing work without understanding its purpose.\
+- Avoid unnecessary dependencies and paid services.\
+- Prioritize maintainable, well-organized, modular code.\
+- Keep documentation updated as implementation progresses.\
+- Clearly identify assumptions, unresolved decisions, and technical limitations.\
+- Do not begin implementing features until the relevant requirements have been understood.\
+\
+If information is missing or two project documents appear to conflict, identify the issue and ask for clarification rather than silently making a decision.\
+\
+---\
+\
+# 1. Project Overview\
+\
+SubculturesStyleStudio is a fashion-focused website primarily designed for female users aged approximately 16\'9629 who enjoy fashion, alternative aesthetics, personal styling, and subculture-inspired clothing.\
+\
+The experience combines:\
+\
+- Interactive fashion discovery.\
+- A free personal style quiz.\
+- A virtual dress-up game.\
+- Custom-curated physical fashion bundles.\
+- A post-purchase personalization questionnaire.\
+- Email-based customer profiles and saved dolls.\
+\
+The overall experience should feel nostalgic, expressive, interactive, and visually distinctive.\
+\
+The inspiration is the feeling of early-2000s fashion websites and virtual closet games, reimagined with a polished modern interface.\
+\
+## Primary Business Model\
+\
+The primary products are physical, individually curated fashion bundles.\
+\
+The quiz and dress-up game are free experiences that introduce visitors to the brand and encourage engagement with the physical products.\
+\
+**The quiz is not a product. The dress-up game is not a product. The physical clothing bundles are the products being sold.**\
+\
+---\
+\
+# 2. Physical Products\
+\
+There are three primary bundle aesthetics:\
+\
+- Y2K\
+- Fairycore / Fairy Grunge\
+- Alternative\
+\
+All three aesthetics use the same bundle tiers and pricing.\
+\
+| Bundle | Clothing Items | Accessories | Price |\
+|---|---:|---:|---:|\
+| Mini | 2 | 1 | $75 |\
+| Small | 3 | 1 | $95 |\
+| Medium | 5 | 1 | $175 |\
+\
+Bundles are individually curated and may include thrifted, vintage, and occasionally new clothing.\
+\
+Products are one-of-a-kind. Website photography may show previous bundles or inspiration and should not imply that the exact photographed items are guaranteed to be included in a future order.\
+\
+The curation process should account for the customer's sizes, preferences, dislikes, and chosen aesthetic.\
+\
+---\
+\
+# 3. The Three Aesthetics\
+\
+The website has three primary visual themes.\
+\
+The selected theme should influence the visual presentation throughout the website, including colors, typography, textures, decorative elements, and overall atmosphere.\
+\
+The theme selector should be accessible throughout the website.\
+\
+## Y2K\
+\
+The default website theme.\
+\
+Visual direction:\
+- Early-2000s fashion and internet nostalgia.\
+- Glamorous, playful, feminine styling.\
+- Pink-forward color palettes.\
+- Glossy details and expressive visual elements.\
+- Occasional cyber-inspired influences.\
+\
+Avoid making the aesthetic look like a generic modern interpretation of Y2K.\
+\
+## Alternative\
+\
+Visual direction:\
+- Goth.\
+- Punk.\
+- Grunge.\
+- Emo.\
+- Edgy alternative fashion.\
+- Expressive and rebellious styling.\
+\
+The aesthetic should feel authentic and fashion-oriented rather than overly dark, horror-inspired, or vampire-themed.\
+\
+## Fairycore / Fairy Grunge / Earthy\
+\
+Visual direction:\
+- Earthy fairycore.\
+- Early goth hippie influences.\
+- Nature-inspired textures.\
+- Whimsical and mystical details.\
+- Delicate elements balanced with grunge and alternative influences.\
+\
+Potential colors include moss, forest green, olive, earthy brown, cream, and dusty mauve.\
+\
+Avoid generic boho, overly cheesy fairy illustrations, tacky decorations, and renaissance-fair styling.\
+\
+**Important:** The three aesthetics must remain visually distinct. Their designs should follow the Gemini Asset Library Brief rather than generic interpretations of these categories.\
+\
+---\
+\
+# 4. Free Fashion Quiz\
+\
+The public-facing style quiz is free and does not require a purchase.\
+\
+Its purpose is to help visitors explore their fashion preferences and discover which aesthetics or combinations of aesthetics appeal to them.\
+\
+Requirements:\
+- Engaging and entertaining quiz experience.\
+- Questions designed around fashion preferences.\
+- Results that can represent blended aesthetics.\
+- Visually appealing results presentation.\
+- Ability to associate saved results with an email-based customer profile.\
+\
+The quiz should not be treated as a product or paid service.\
+\
+The public quiz is separate from the post-purchase personalization questionnaire.\
+\
+---\
+\
+# 5. Virtual Dress-Up Game\
+\
+The website includes a free interactive dress-up game.\
+\
+The experience should capture the nostalgic feeling of early-2000s virtual fashion games while using original artwork and an original visual identity.\
+\
+## Basic functionality\
+\
+- One customizable virtual doll.\
+- Customizable skin tone.\
+- Multiple hairstyles.\
+- Clothing selection.\
+- Shoes.\
+- A small selection of accessories.\
+- Mix-and-match styling.\
+- Ability to save completed doll outfits.\
+\
+The free-play version should allow users to explore clothing from all three aesthetics.\
+\
+## Post-Purchase Game\
+\
+Customers who purchase a bundle should have access to additional clothing options associated with their purchased aesthetic.\
+\
+However, users should not be restricted to only one aesthetic. Fashion is personal and often blends multiple styles.\
+\
+The game should support this flexibility.\
+\
+## Asset Management\
+\
+Clothing and doll assets will be created separately and manually added to the website's asset library.\
+\
+The website itself should not require AI image generation or AI clothing-photo conversion.\
+\
+The game should use organized, reusable image assets and code-based layering and positioning.\
+\
+The Gemini Asset Library Brief defines the visual standards for these assets.\
+\
+---\
+\
+# 6. Post-Purchase Personalization Questionnaire\
+\
+This questionnaire is completed by customers after purchasing a physical bundle.\
+\
+It is separate from the free public style quiz.\
+\
+The questionnaire should be associated with the customer's order and accessible through a secure order-linked process.\
+\
+Information collected should include:\
+\
+- Top size.\
+- Bottom size.\
+- Favorite colors.\
+- Colors or styles the customer dislikes.\
+- Absolute clothing preferences or exclusions.\
+- Masculine-to-feminine styling preference.\
+- Preferred substyles within the selected aesthetic.\
+\
+Examples of substyle preferences:\
+\
+**Y2K**\
+- McBling.\
+- All pink.\
+- Cyber Y2K.\
+\
+**Alternative**\
+- Goth.\
+- Punk.\
+- Grunge.\
+- Emo.\
+\
+**Fairycore / Earthy**\
+- Grungy and earthy.\
+- Feminine and fairy-inspired.\
+- Vintage hippie.\
+\
+The questionnaire should allow customers to express blended preferences while still identifying a dominant aesthetic for the curation process.\
+\
+The questionnaire should be designed to make the customer's preferences easy for the owner to review when preparing an order.\
+\
+---\
+\
+# 7. Customer Profiles and Saved Content\
+\
+The project does not require traditional customer accounts with conventional usernames and passwords.\
+\
+Instead, customers should have email-based profiles.\
+\
+Expected functionality:\
+\
+- Associate quiz results with an email address.\
+- Associate purchases with customer profiles.\
+- Link post-purchase questionnaire responses to orders.\
+- Save virtual doll outfits.\
+- Allow customers to return and access their saved content.\
+\
+Email-based identity should use a secure verification process.\
+\
+Saving a doll should not automatically enroll someone in marketing emails. Marketing subscriptions and consent must be handled separately.\
+\
+---\
+\
+# 8. Website Structure\
+\
+The final page structure should follow the Master Project Blueprint.\
+\
+Expected sections include:\
+\
+- Homepage.\
+- Shop / bundle collection.\
+- Individual bundle pages.\
+- Free style quiz.\
+- Quiz results.\
+- Virtual dress-up game.\
+- Customer questionnaire access.\
+- Customer profile and saved content.\
+- Owner administration area.\
+\
+The website should have a prominent aesthetic selector accessible throughout the experience.\
+\
+Navigation and page structure should feel cohesive rather than like separate tools assembled into one website.\
+\
+---\
+\
+# 9. E-Commerce and Payments\
+\
+The website sells physical clothing bundles.\
+\
+Payment processing will use Stripe.\
+\
+Requirements include:\
+\
+- Secure checkout.\
+- Reliable order creation.\
+- Verified payment confirmation through Stripe webhooks.\
+- Order records stored in the backend.\
+- Customer and order association.\
+- Post-purchase questionnaire access.\
+- Owner-facing order management.\
+\
+The website should not treat successful checkout redirection alone as proof of payment. Payment status must be verified server-side.\
+\
+---\
+\
+# 10. Owner Administration\
+\
+The owner needs a practical way to manage the business without manually accessing the database.\
+\
+The administration experience should support:\
+\
+- Viewing orders.\
+- Viewing customer information.\
+- Reviewing questionnaire responses.\
+- Tracking order fulfillment.\
+- Adding internal notes.\
+- Managing relevant customer and order information.\
+\
+The administration interface should prioritize usability and simplicity.\
+\
+A complex inventory management system is not required unless future business needs justify it.\
+\
+---\
+\
+# 11. Future Features\
+\
+The following ideas may be considered after the core website is functional.\
+\
+## Customer Fashion Gallery\
+\
+A potential future feature is a customer-submitted fashion gallery where customers can share photos of themselves wearing their curated bundles.\
+\
+The goal would be to create an online fashion magazine/community experience.\
+\
+This feature is not required for the initial release.\
+\
+Any implementation must consider:\
+- User consent.\
+- Image moderation.\
+- Privacy.\
+- Content removal.\
+- Appropriate access controls.\
+\
+---\
+\
+# 12. Technical Direction\
+\
+The final technology stack should be selected based on the project's actual requirements.\
+\
+The primary technical priorities are:\
+\
+1. Keep operating costs as close to zero as reasonably possible.\
+2. Use free-tier hosting and services where practical.\
+3. Avoid unnecessary monthly subscriptions.\
+4. Build a reliable and maintainable application.\
+5. Keep the architecture scalable enough to accommodate future features.\
+6. Avoid overengineering the initial release.\
+\
+## Proposed Stack\
+\
+The following is a recommended starting point, subject to technical validation before implementation.\
+\
+| Area | Proposed Technology |\
+|---|---|\
+| Frontend | React |\
+| Build Tool | Vite |\
+| Language | TypeScript |\
+| Hosting | Cloudflare Pages |\
+| Backend | Cloudflare Workers |\
+| Database | Cloudflare D1 |\
+| Image Storage | Cloudflare R2, if needed |\
+| Payments | Stripe |\
+| Source Control | GitHub |\
+\
+The coding agent should verify current platform capabilities, free-tier limits, and compatibility before committing to the architecture.\
+\
+Do not introduce paid infrastructure without explaining why it is necessary and obtaining approval.\
+\
+---\
+\
+# 13. Development Priorities\
+\
+Development should proceed in logical stages.\
+\
+The Master Project Blueprint contains the detailed implementation roadmap and acceptance criteria.\
+\
+General priorities:\
+\
+1. Review and finalize project architecture.\
+2. Establish the application foundation.\
+3. Build the visual design system and responsive website structure.\
+4. Implement the three aesthetic themes.\
+5. Develop the shop and physical bundle pages.\
+6. Implement the free style quiz.\
+7. Build the virtual dress-up game and asset-loading system.\
+8. Implement email-based customer identity and saved content.\
+9. Build the post-purchase questionnaire.\
+10. Integrate Stripe and order processing.\
+11. Build the owner administration interface.\
+12. Test security, accessibility, responsiveness, and complete purchase workflows.\
+13. Prepare for deployment.\
+\
+The development process should favor functional, testable milestones rather than attempting to build the entire website in one pass.\
+\
+---\
+\
+# 14. Security and Quality Requirements\
+\
+The application must follow good security practices.\
+\
+Important requirements:\
+\
+- Never expose secret API keys in frontend code.\
+- Store secrets in appropriate server-side environment variables.\
+- Verify Stripe webhook signatures.\
+- Validate user input server-side.\
+- Protect customer and order information.\
+- Secure owner administration access.\
+- Implement appropriate authorization checks.\
+- Use secure customer identity verification.\
+- Avoid collecting unnecessary personal information.\
+\
+The application should also be:\
+\
+- Mobile responsive.\
+- Accessible.\
+- Performance-conscious.\
+- Maintainable.\
+- Organized into reusable components.\
+- Tested across major user workflows.\
+\
+---\
+\
+# 15. Project Documentation\
+\
+The following documents are essential to the project.\
+\
+| Document | Purpose |\
+|---|---|\
+| `README.md` | Project overview and development instructions |\
+| `SubculturesStyleStudio_Master_Project_Blueprint.md` | Complete product requirements, technical planning, and implementation roadmap |\
+| `SubculturesStyleStudio_Gemini_Asset_Library_Brief.md` | Visual identity, illustration direction, doll assets, and clothing asset standards |\
+\
+These documents should remain synchronized as the project develops.\
+\
+The README should provide an overview, not replace the detailed blueprint or asset library brief.\
+\
+---\
+\
+# 16. Final Project Principles\
+\
+Every development decision should support the following principles:\
+\
+- The physical curated fashion bundles are the primary products.\
+- The quiz and dress-up game are free experiences.\
+- The three aesthetics must have distinct and intentional visual identities.\
+- The website should feel like a fashion experience, not a generic ecommerce template.\
+- Original visual assets and illustrations are essential to the brand.\
+- The dress-up game should be interactive, flexible, and enjoyable.\
+- The customer's individual preferences should influence physical bundle curation.\
+- Keep the technology practical and affordable.\
+- Avoid unnecessary AI integrations and recurring service costs.\
+- Do not sacrifice the established creative direction for implementation convenience.\
+\
+**When in doubt, consult the Master Project Blueprint and Gemini Asset Library Brief before making a decision.**\
+\
+}

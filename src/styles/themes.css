@@ -1,0 +1,137 @@
+/* ==========================================================================
+   Subcultures Style Studio — Theme Design Tokens
+   Three completely distinct visual atmospheres:
+   - y2k (default): Pink-forward glossy Y2K fashion magazine & doll glam
+   - alternative: Dark editorial goth, punk & grunge with crimson/silver bite
+   - fairycore: Moody earthy fairy grunge, forest moss, dusty mauve & parchment
+   ========================================================================== */
+
+:root,
+[data-theme='y2k'] {
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-accent: 'Silkscreen', monospace;
+
+  --bg-page: #fff2f8;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #ffe4f2;
+  --bg-nav: rgba(255, 240, 248, 0.9);
+  --bg-pattern: radial-gradient(circle at 18% 12%, rgba(255, 102, 181, 0.22) 0, transparent 42%),
+    radial-gradient(circle at 86% 24%, rgba(169, 206, 255, 0.22) 0, transparent 36%),
+    radial-gradient(rgba(255, 72, 165, 0.16) 1.2px, transparent 1.2px);
+  --bg-pattern-size: 100% 100%, 100% 100%, 24px 24px;
+
+  --text-primary: #3b0827;
+  --text-secondary: #6d2651;
+  --text-muted: #934c75;
+  --text-on-accent: #ffffff;
+
+  --accent-primary: #e81b83;
+  --accent-primary-hover: #c9116e;
+  --accent-secondary: #ff7ac6;
+  --accent-tertiary: #79b4ff;
+
+  --border-color: #f6a4cf;
+  --border-strong: #e81b83;
+  --radius-card: 24px;
+  --radius-btn: 999px;
+  --radius-badge: 999px;
+
+  --shadow-card: 0 10px 28px rgba(232, 27, 131, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-btn: 0 6px 0 #9f0b56, 0 10px 22px rgba(232, 27, 131, 0.28);
+  --btn-gradient: linear-gradient(180deg, #ff74be 0%, #e81b83 55%, #c7106c 100%);
+  --badge-bg: #ffd6eb;
+  --badge-text: #8c0d4d;
+  --ornament-char: '✦';
+  --theme-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M4 2 L19 11 L12 13 L10 20 Z' fill='%23ff48a5' stroke='%23ffffff' stroke-width='1.5'/%3E%3Cpath d='M18 3 L19 6 L22 7 L19 8 L18 11 L17 8 L14 7 L17 6 Z' fill='%23ff99d1'/%3E%3C/svg%3E") 4 2, auto;
+}
+
+[data-theme='alternative'] {
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+  --font-accent: 'Space Grotesk', monospace;
+
+  --bg-page: #0e0c11;
+  --bg-surface: #17141d;
+  --bg-surface-elevated: #221c2b;
+  --bg-nav: rgba(14, 12, 17, 0.92);
+  --bg-pattern: radial-gradient(circle at 15% 15%, rgba(158, 27, 59, 0.22) 0, transparent 42%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 1px,
+      transparent 1px,
+      transparent 14px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+  --bg-pattern-size: 100% 100%, 28px 28px, 28px 28px;
+
+  --text-primary: #f3eef7;
+  --text-secondary: #d1c6db;
+  --text-muted: #9e91aa;
+  --text-on-accent: #ffffff;
+
+  --accent-primary: #b82147;
+  --accent-primary-hover: #d42b56;
+  --accent-secondary: #c9c0d6;
+  --accent-tertiary: #5d3669;
+
+  --border-color: #3a3147;
+  --border-strong: #c9c0d6;
+  --radius-card: 10px;
+  --radius-btn: 6px;
+  --radius-badge: 4px;
+
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.65), inset 0 0 0 1px rgba(201, 192, 214, 0.08);
+  --shadow-btn: 0 4px 0 #5b0c20, 0 10px 24px rgba(184, 33, 71, 0.35);
+  --btn-gradient: linear-gradient(180deg, #c9264f 0%, #8f1635 100%);
+  --badge-bg: #2e1828;
+  --badge-text: #f3c6d2;
+  --ornament-char: '†';
+  --theme-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M4 2 L19 11 L12 13 L10 20 Z' fill='%23b82147' stroke='%23e5dff0' stroke-width='1.5'/%3E%3C/svg%3E") 4 2, auto;
+}
+
+[data-theme='fairycore'] {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-accent: 'Cormorant Garamond', Georgia, serif;
+
+  --bg-page: #181f17;
+  --bg-surface: #222a20;
+  --bg-surface-elevated: #2c3529;
+  --bg-nav: rgba(24, 31, 23, 0.92);
+  --bg-pattern: radial-gradient(circle at 20% 10%, rgba(114, 134, 86, 0.24) 0, transparent 45%),
+    radial-gradient(circle at 82% 28%, rgba(173, 132, 141, 0.16) 0, transparent 40%),
+    radial-gradient(rgba(235, 226, 207, 0.06) 1px, transparent 1px);
+  --bg-pattern-size: 100% 100%, 100% 100%, 22px 22px;
+
+  --text-primary: #efe7d6;
+  --text-secondary: #cfc5b0;
+  --text-muted: #9fa694;
+  --text-on-accent: #181f17;
+
+  --accent-primary: #93a776;
+  --accent-primary-hover: #a9bd8c;
+  --accent-secondary: #c196a0;
+  --accent-tertiary: #7c5c49;
+
+  --border-color: #46533e;
+  --border-strong: #93a776;
+  --radius-card: 18px;
+  --radius-btn: 14px;
+  --radius-badge: 999px;
+
+  --shadow-card: 0 12px 30px rgba(8, 12, 7, 0.55), inset 0 1px 0 rgba(239, 231, 214, 0.07);
+  --shadow-btn: 0 4px 0 #4d5c38, 0 8px 20px rgba(0, 0, 0, 0.35);
+  --btn-gradient: linear-gradient(180deg, #a8bd89 0%, #7d925f 100%);
+  --badge-bg: #36412f;
+  --badge-text: #e3eccd;
+  --ornament-char: '☾';
+  --theme-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M4 2 L19 11 L12 13 L10 20 Z' fill='%2393a776' stroke='%23efe7d6' stroke-width='1.5'/%3E%3C/svg%3E") 4 2, auto;
+}

@@ -1,0 +1,26 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+dist-ssr
+.wrangler
+
+# Environment & local DB
+.env
+.env.*
+!.env.example
+.dev.vars
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# OS
+.DS_Store
+*.local
+*.tsbuildinfo

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <!-- Studded choker -->
+  <path d="M185 232 Q200 240 215 232" stroke="#15121A" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="192" cy="235" r="2" fill="#E3DCEB"/>
+  <circle cx="200" cy="236" r="2" fill="#E3DCEB"/>
+  <circle cx="208" cy="235" r="2" fill="#E3DCEB"/>
+  <!-- Cross earrings -->
+  <g stroke="#E3DCEB" stroke-width="2" stroke-linecap="round">
+    <line x1="149" y1="160" x2="149" y2="178"/><line x1="143" y1="166" x2="155" y2="166"/>
+    <line x1="251" y1="160" x2="251" y2="178"/><line x1="245" y1="166" x2="257" y2="166"/>
+  </g>
+
+</svg>

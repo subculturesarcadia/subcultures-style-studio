@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <!-- Baguette purse held by right hand near (276, 412) -->
+  <path d="M266 406 C262 375, 290 375, 288 406" stroke="#FF6EC0" stroke-width="3.5" fill="none"/>
+  <path d="M254 406 L298 406 L304 452 Q276 462 248 452 Z" fill="#FF48A5" stroke="#7A0B44" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="272" y="424" width="10" height="7" rx="2" fill="#FFF0F8"/>
+
+</svg>

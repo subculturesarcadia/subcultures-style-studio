@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760" fill="none">
+
+  <!-- Spiky buns -->
+  <circle cx="144" cy="76" r="24" fill="#2A1D29" stroke="#120912" stroke-width="2.5"/>
+  <circle cx="256" cy="76" r="24" fill="#2A1D29" stroke="#120912" stroke-width="2.5"/>
+  <path d="M132 58 L120 42 L142 54 M150 52 L156 36 L158 55" stroke="#FF4CA8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M268 58 L280 42 L258 54 M250 52 L244 36 L242 55" stroke="#FF4CA8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Crown & hot pink face-framing streaks -->
+  <path d="M144 130 C145 78, 178 68, 200 72 C222 68, 255 78, 256 130 C244 102, 222 92, 200 96 C178 92, 156 102, 144 130 Z" fill="#2A1D29" stroke="#120912" stroke-width="2.5"/>
+  <path d="M148 115 C140 155, 134 210, 142 246 C149 216, 154 166, 156 130 Z" fill="#FF4CA8" stroke="#6E1242" stroke-width="1.8"/>
+  <path d="M252 115 C260 155, 266 210, 258 246 C251 216, 246 166, 244 130 Z" fill="#FF4CA8" stroke="#6E1242" stroke-width="1.8"/>
+
+</svg>
